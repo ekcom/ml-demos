@@ -5,6 +5,7 @@ Some demos of different machine learning techniques.
 ## Supervised
 
 - Classification
+    - K-Nearest Neighbors
 - Regression
 
 ## Unsupervised
@@ -12,3 +13,7 @@ Some demos of different machine learning techniques.
 - Dimension Reduction
 - Clustering
 - Neural Networks
+
+## Libraries
+
+- [scikit-learn](https://scikit-learn.org/stable/): General supervised learning
