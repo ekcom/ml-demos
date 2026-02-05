@@ -6,6 +6,7 @@ Some demos of different machine learning techniques.
 
 - Classification
     - K-Nearest Neighbors
+    - Naive Bayes
 - Regression
 
 ## Unsupervised
