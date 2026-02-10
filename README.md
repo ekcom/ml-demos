@@ -9,6 +9,7 @@ Some demos of different machine learning techniques.
     - Naive Bayes
     - Decision Tree
         - Random Forest
+    - Support Vector Machine
 - Regression
 
 ## Unsupervised
