@@ -8,6 +8,7 @@ Some demos of different machine learning techniques.
     - K-Nearest Neighbors
     - Naive Bayes
     - Decision Tree
+        - Random Forest
 - Regression
 
 ## Unsupervised
